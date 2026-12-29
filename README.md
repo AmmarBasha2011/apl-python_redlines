@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة python_redlines للغة APL
 
 مكتبة python_redlines للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `python_redlines`.
